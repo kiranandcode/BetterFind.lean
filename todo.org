@@ -1,0 +1,21 @@
+* Tasks
+** TODO Handle Parsing of Search Pattern (2 cases)
+*** DONE Case 1: [ search expression ] (same as find)
+CLOSED: [2025-08-04 Mon 10:47]
+*** TODO Case 1.5 [ search expression ] constraints (handle parsing)
+*** TODO case 2: search patterns
+**** String
+**** Patterns
+** DONE Implement case analysis and handle default find behaviour and test it out
+CLOSED: [2025-08-04 Mon 10:48]
+** DONE Extend find behaviour with constraints 
+CLOSED: [2025-08-04 Mon 15:49]
+*** DONE Parse term into patterns....
+CLOSED: [2025-08-04 Mon 12:13]
+**** DONE Either a string, a name or a term
+CLOSED: [2025-08-04 Mon 12:13]
+**** DONE Add datatype
+CLOSED: [2025-08-04 Mon 12:13]
+** DONE Figure out howoooooooooooooooooooo lean does it???
+CLOSED: [2025-08-04 Mon 15:49]
+** TODO Implement matching of patterns...

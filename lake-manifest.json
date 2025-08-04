@@ -1,0 +1,15 @@
+{"version": "1.1.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "git@github.com:leanprover-community/batteries.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "6a49e4c22164b1d18665837cf1e148131c7a6c4d",
+   "name": "batteries",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": null,
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "betterfind",
+ "lakeDir": ".lake"}
