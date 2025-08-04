@@ -13,6 +13,6 @@ def exprMatchesIdentAndStringPatterns (spats: List String) (ipats : List Lean.Na
   let eIdents := e.identifiers .emptyWithCapacity
   if not $ ipats.all (fun name => eIdents.contains name) then
      return false
-  spats.any (fun name => Lean.FuzzyMatching.fuzzyMatch name n.toString)
+  spats.isEmpty || spats.any (fun name => Lean.FuzzyMatching.fuzzyMatch name n.toString)
 
 end BetterFind

@@ -6,16 +6,11 @@ import BetterFind.Database
 import BetterFind.Search
 import BetterFind.Filtering
 
-
-
-
 elab "bfind " t:term  : tactic => open Lean.Elab in do
     -- vanilla search
     let t ← Term.elabTerm t none
     Term.synthesizeSyntheticMVars (postpone := .no) (ignoreStuckTC := true)
     BetterFind.findTypeBase t 30 (fun n cty => do Lean.logInfo s!"{n}: {cty}";  pure .true)
-
-
 
 elab "bfind " t:term ":" constraints:term : tactic => open Lean.Elab in do
    let t <- Term.elabTerm t none
@@ -71,7 +66,3 @@ elab "bfind " t:term ":" constraints:term : tactic => open Lean.Elab in do
         Lean.logInfo s!"{ident}: {thm.type}"
        
      pure ()
-
-
-theorem ex x: 1 + x = x + 1 := by
-      bfind (?x + _ = _)  : "assoc" Nat 
